@@ -1,0 +1,6 @@
+{
+  "name": "BTC Candle Flow",
+  "description": "Bitcoin 15m candle probability analyzer. Calculate follow-through and reversal stats based on time, volatility, and trend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Data Analysis", "Financial Statistics"]
+}

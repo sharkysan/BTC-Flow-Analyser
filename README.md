@@ -1,11 +1,23 @@
-<div align="center">
+# BTC Flow Analyser
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+High-precision probability engine for Bitcoin 15-minute candlesticks. Analyze Follow-Through vs. Reversal probabilities based on time, trend, and volatility.
 
-  <h1>Built with AI Studio</h2>
+## Features
+- Real-time Binance API integration
+- Hourly and Weekly probability distribution
+- Trend phase filtering (Bullish/Bearish/Sideways)
+- Volatility threshold analysis
+- Modern Frosted Glass UI
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Tech Stack
+- React 19
+- Vite
+- Tailwind CSS 4
+- Framer Motion
+- Recharts
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Installation
+```bash
+npm install
+npm run dev
+```
